@@ -17,6 +17,8 @@ The AI4I 2020 Predictive Maintenance Dataset contains 10,000 synthetic records r
 
 The dataset presents a significant class imbalance, making Precision, Recall and F1-Score particularly important for model evaluation.
 
+Dataset license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
 ## Input Features
 
 | Feature | Description |
